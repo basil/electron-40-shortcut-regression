@@ -1,0 +1,13 @@
+{
+  "name": "electron-global-shortcut-fiddle-40",
+  "version": "1.0.0",
+  "description": "Basic Electron fiddle app using global shortcut Control+Shift+Y (Electron 40)",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^40.4.1"
+  }
+}
